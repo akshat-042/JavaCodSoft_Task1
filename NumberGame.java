@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.util.Random;
 
-public class NumberGame_task1 {
+public class NumberGame {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
